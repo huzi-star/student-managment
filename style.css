@@ -1,0 +1,126 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  min-height: 100vh;
+  padding: 20px;
+  color: #333;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #2c3e50;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Input Section */
+.student-list {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.student-list input,
+#search {
+  padding: 15px 20px;
+  border-radius: 50px;
+  border: 1px solid #ddd;
+  outline: none;
+  width: 180px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.student-list input:focus,
+#search:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52,152,219,0.4);
+}
+.btnAll{
+    margin-left: 33%;
+}
+
+/* Buttons */
+button {
+  background: #3498db;
+  color: #fff;
+  padding: 8px 50px;
+  /* margin-left : 350px; */
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Table */
+.allstudent ul,
+#ul2,
+#ul3,
+#ul4 {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 850px;
+}
+
+.allstudent table,
+#ul2 table,
+#ul3 table,
+#ul4 table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.allstudent th,
+.allstudent td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.allstudent th {
+  background: #3498db;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.9rem;
+}
+
+.allstudent tr:hover {
+  background: #f1f9ff;
+}
+
+/* Delete Button in Table */
+.delete-btn {
+  background: #e74c3c;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
